@@ -10,11 +10,7 @@ Sales opportunities were ranked by expected value, which considers both the pred
 - Business Lead (Parts 5–6): [Jeylian C.]
 
 ### Key Findings
-- 250 out of 1,250 sales opportunities were prioritized.
-- Expected-value ranking reached approximately 50% of total realized sales value, compared to an expected 20% through random selection.
-- Enterprise accounted for 204 prioritized opportunities, followed by Midmarket with 45 and Small businesses with 1.
-- Linear and logistic regression provide complementary insights into deal amounts and win probabilities.
-
+-
 ### Business Recommendations
 - Focus sales resources on opportunities with higher expected values.
 - Provide personalized follow-ups for the prioritized 20%.
@@ -27,4 +23,3 @@ Sales opportunities were ranked by expected value, which considers both the pred
 - Prioritization may result in unequal attention across customer segments.
 
 ### Ethical Considerations
-Maintain a standard level of customer service for all customers, regardless of their expected-value ranking.
